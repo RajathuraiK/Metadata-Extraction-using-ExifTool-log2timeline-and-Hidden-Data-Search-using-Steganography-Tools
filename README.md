@@ -58,6 +58,7 @@ exiftool -r /path/to/folder
 
 - ```-GPSLatitude -GPSLongitude: Extract GPS data```
 
+<img width="955" height="910" alt="image" src="https://github.com/user-attachments/assets/3a62f93d-2d57-4b46-abb9-56bb11e4503a" />
 
 
 ### install log2timeline
@@ -72,6 +73,7 @@ sudo apt install steghide -y
 ```
 steghide embed -cf /home/kali/Downloads/wallpaper.jpg -ef /home/kali/Downloads/secret.txt
 ```
+<img width="955" height="910" alt="image" src="https://github.com/user-attachments/assets/c91d3e48-b4cb-4fb7-9064-5061ad2663c9" />
 
 
 - **Extract hidden data:**
@@ -79,6 +81,7 @@ steghide embed -cf /home/kali/Downloads/wallpaper.jpg -ef /home/kali/Downloads/s
 steghide extract -sf hidden.jpg
 
 ```
+<img width="955" height="910" alt="image" src="https://github.com/user-attachments/assets/43afe629-2cac-41f3-b656-79b258736008" />
 
 
 ### Using binwalk – for file analysis
@@ -89,6 +92,7 @@ binwalk suspicious.jpg
 ```bash
 binwalk /home/kali/Downloads/wallpaper.jpg
 ```
+<img width="955" height="910" alt="image" src="https://github.com/user-attachments/assets/f06fd788-ee8b-4f09-af85-ba558c490eff" />
 
 
 ## RESULT:
